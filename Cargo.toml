@@ -10,7 +10,7 @@ name = "rleveldb"
 crate-type = ["cdylib"]
 
 [dependencies]
-pyo3 = { version = "0.24", features = ["extension-module"] }
+pyo3 = { version = "0.24", features = ["extension-module", "abi3-py38"] }
 memmap2 = "0.9"
 crc32c = "0.6"
 snap = "1"
